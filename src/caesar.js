@@ -15,11 +15,7 @@ const caesarModule = (function () {
     if (!shift || shift === 0 || shift < -25 || shift > 25) return false;
 
     // If false, decoder should undo the encoder shift
-    if (encode) {
-      shift = shift;
-    } else {
-      shift = -shift;
-    }
+    if (!encode) shift = -shift;
 
       // Create arrays for the alphabet, input, and outputs
       const alphabet = 'abcdefghijklmnopqrstuvwxyz'.split('');
