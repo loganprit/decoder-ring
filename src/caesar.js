@@ -32,7 +32,7 @@ const caesarModule = (function () {
           output += input[i];
         } else {
           // Find the shifted index value
-          let shiftedIndex = (index + shift + 26) % 26; // Wrap the index if necessary
+          let shiftedIndex = (index + shift) % 26;
           output += alphabet[shiftedIndex];
         }
       }
