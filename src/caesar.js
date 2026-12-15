@@ -40,7 +40,7 @@ const caesarModule = (function () {
           output += alphabet[shiftedIndex];
         }
       }
-      return output
+      return output;
     }
 
   return {
